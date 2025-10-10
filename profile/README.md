@@ -8,7 +8,7 @@ We're currently preparing the source code for public release. This includes:
 - 📝 Adding proper documentation
 - 🔧 Modernizing configuration management
 
-**Expected Release: Early 2026**
+**Expected Source Code Release: Early 2026**
 
 Stay tuned for updates!
 
